@@ -13,16 +13,16 @@
 | 02_ControlFlow | Условия (if/else, switch) |
 | 03_Arrays | Массивы и матрицы |
 | 04_Strings | Строки (`std::string`) |
-| 05_Functions_Pointers | Функции, ссылки, указатели |
+| 05_Functions_and_Pointers | Функции, ссылки, указатели |
 | 06_DynamicMemory | Динамическая память (new/delete) |
 | 07_Structures | Структуры |
 | 08_Enumerations | Перечисления (enum) |
-| 09_Errors | Обработка исключений (try/catch) |
+| 09_Error_Handling | Обработка исключений (try/catch) |
 | 10_BuiltinFunctions | Встроенные функции (cmath, cstring) |
 | 11_FileIO | Работа с файлами (fstream) |
-| 12_Filesystem | Файловая система C++17 |
+| 12_File_System | Файловая система C++17 |
 
-Задачи: [01_Basics/Practice/problems.md](./01_Basics/Practice/problems.md)
+Задачи: [01_Basics/Practice_Exercises/problems.md](./01_Basics/Practice_Exercises/problems.md)
 
 ---
 
@@ -35,7 +35,7 @@
 | 03_Inheritance | Наследование |
 | 04_Templates | Шаблоны (template) |
 
-Задачи: [02_OOP/Practice/problems.md](./02_OOP/Practice/problems.md)
+Задачи: [02_OOP/Practice_Exercises/problems.md](./02_OOP/Practice_Exercises/problems.md)
 
 ---
 
@@ -48,7 +48,7 @@
 | 03_Functors_Lambdas | Функторы, лямбды, алгоритмы STL |
 | 04_Chrono | Измерение времени (chrono) |
 
-Задачи: [03_STL_Advanced/Practice/problems.md](./03_STL_Advanced/Practice/problems.md)
+Задачи: [03_STL_Advanced/Practice_Exercises/problems.md](./03_STL_Advanced/Practice_Exercises/problems.md)
 
 ---
 
