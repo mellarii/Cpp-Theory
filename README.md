@@ -9,18 +9,18 @@
 
 | Папка | Тема | Теория |
 |-------|------|--------|
-| 01_DataTypes | Типы данных, переменные | [📄](01_DataTypes/theory.md) |
-| 02_ControlFlow | Условия (if/else, switch) | [📄](02_ControlFlow/theory.md) |
-| 03_Arrays | Массивы и матрицы | [📄](03_Arrays/theory.md) |
-| 04_Strings | Строки (`std::string`) | [📄](04_Strings/theory.md) |
-| 05_Functions_and_Pointers | Функции, ссылки, указатели | [📄](05_Functions_and_Pointers/theory.md) |
-| 06_DynamicMemory | Динамическая память (new/delete) | [📄](06_DynamicMemory/theory.md) |
-| 07_Structures | Структуры | [📄](07_Structures/theory.md) |
-| 08_Enumerations | Перечисления (enum) | [📄](08_Enumerations/theory.md) |
-| 09_Error_Handling | Обработка исключений (try/catch) | [📄](09_Error_Handling/theory.md) |
-| 10_BuiltinFunctions | Встроенные функции (cmath, cstring) | [📄](10_BuiltinFunctions/theory.md) |
-| 11_FileIO | Работа с файлами (fstream) | [📄](11_FileIO/theory.md) |
-| 12_File_System | Файловая система C++17 | [📄](12_File_System/theory.md) |
+| 01_DataTypes | Типы данных, переменные | [📄](01_Basics/01_DataTypes/theory.md) |
+| 02_ControlFlow | Условия (if/else, switch) | [📄](01_Basics/02_ControlFlow/theory.md) |
+| 03_Arrays | Массивы и матрицы | [📄](01_Basics/03_Arrays/theory.md) |
+| 04_Strings | Строки (`std::string`) | [📄](01_Basics/04_Strings/theory.md) |
+| 05_Functions_and_Pointers | Функции, ссылки, указатели | [📄](01_Basics/05_Functions_and_Pointers/theory.md) |
+| 06_DynamicMemory | Динамическая память (new/delete) | [📄](01_Basics/06_DynamicMemory/theory.md) |
+| 07_Structures | Структуры | [📄](01_Basics/07_Structures/theory.md) |
+| 08_Enumerations | Перечисления (enum) | [📄](01_Basics/08_Enumerations/theory.md) |
+| 09_Error_Handling | Обработка исключений (try/catch) | [📄](01_Basics/09_Error_Handling/theory.md) |
+| 10_BuiltinFunctions | Встроенные функции (cmath, cstring) | [📄](01_Basics/10_BuiltinFunctions/theory.md) |
+| 11_FileIO | Работа с файлами (fstream) | [📄](01_Basics/11_FileIO/theory.md) |
+| 12_File_System | Файловая система C++17 | [📄](01_Basics/12_File_System/theory.md) |
 
 Задачи: [01_Basics/Practice_Exercises/problems.md](./01_Basics/Practice_Exercises/problems.md)
 
