@@ -7,20 +7,20 @@
 ### [01_Basics](./01_Basics) — Основы C++
 Базовые концепции языка без ООП.
 
-| Папка | Тема |
-|-------|------|
-| 01_DataTypes | Типы данных, переменные |
-| 02_ControlFlow | Условия (if/else, switch) |
-| 03_Arrays | Массивы и матрицы |
-| 04_Strings | Строки (`std::string`) |
-| 05_Functions_and_Pointers | Функции, ссылки, указатели |
-| 06_DynamicMemory | Динамическая память (new/delete) |
-| 07_Structures | Структуры |
-| 08_Enumerations | Перечисления (enum) |
-| 09_Error_Handling | Обработка исключений (try/catch) |
-| 10_BuiltinFunctions | Встроенные функции (cmath, cstring) |
-| 11_FileIO | Работа с файлами (fstream) |
-| 12_File_System | Файловая система C++17 |
+| Папка | Тема | Теория |
+|-------|------|--------|
+| 01_DataTypes | Типы данных, переменные | [📄](01_DataTypes/theory.md) |
+| 02_ControlFlow | Условия (if/else, switch) | [📄](02_ControlFlow/theory.md) |
+| 03_Arrays | Массивы и матрицы | [📄](03_Arrays/theory.md) |
+| 04_Strings | Строки (`std::string`) | [📄](04_Strings/theory.md) |
+| 05_Functions_and_Pointers | Функции, ссылки, указатели | [📄](05_Functions_and_Pointers/theory.md) |
+| 06_DynamicMemory | Динамическая память (new/delete) | [📄](06_DynamicMemory/theory.md) |
+| 07_Structures | Структуры | [📄](07_Structures/theory.md) |
+| 08_Enumerations | Перечисления (enum) | [📄](08_Enumerations/theory.md) |
+| 09_Error_Handling | Обработка исключений (try/catch) | [📄](09_Error_Handling/theory.md) |
+| 10_BuiltinFunctions | Встроенные функции (cmath, cstring) | [📄](10_BuiltinFunctions/theory.md) |
+| 11_FileIO | Работа с файлами (fstream) | [📄](11_FileIO/theory.md) |
+| 12_File_System | Файловая система C++17 | [📄](12_File_System/theory.md) |
 
 Задачи: [01_Basics/Practice_Exercises/problems.md](./01_Basics/Practice_Exercises/problems.md)
 
@@ -28,12 +28,12 @@
 
 ### [02_OOP](./02_OOP) — Объектно-ориентированное программирование
 
-| Папка | Тема |
-|-------|------|
-| 01_Classes | Классы, конструкторы, деструкторы, инкапсуляция |
-| 02_FriendFunctions | Дружественные функции и классы |
-| 03_Inheritance | Наследование |
-| 04_Templates | Шаблоны (template) |
+| Папка | Тема | Теория |
+|-------|------|--------|
+| 01_Classes | Классы, конструкторы, деструкторы, инкапсуляция | [📄](01_Classes/theory.md) |
+| 02_FriendFunctions | Дружественные функции и классы | [📄](02_FriendFunctions/theory.md) |
+| 03_Inheritance | Наследование | [📄](03_Inheritance/theory.md) |
+| 04_Templates | Шаблоны (template) | [📄](04_Templates/theory.md) |
 
 Задачи: [02_OOP/Practice_Exercises/problems.md](./02_OOP/Practice_Exercises/problems.md)
 
@@ -41,12 +41,12 @@
 
 ### [03_STL_Advanced](./03_STL_Advanced) — STL и продвинутые темы
 
-| Папка | Тема |
-|-------|------|
-| 01_SmartPointers | Умные указатели (unique_ptr, shared_ptr) |
-| 02_STL_Containers | Контейнеры STL (stack, map) |
-| 03_Functors_Lambdas | Функторы, лямбды, алгоритмы STL |
-| 04_Chrono | Измерение времени (chrono) |
+| Папка | Тема | Теория |
+|-------|------|--------|
+| 01_SmartPointers | Умные указатели (unique_ptr, shared_ptr) | [📄](01_SmartPointers/theory.md) |
+| 02_STL_Containers | Контейнеры STL (stack, map) | [📄](02_STL_Containers/STL_Stack/theory.md), [📄](02_STL_Containers/Map_Anagrams/theory.md) |
+| 03_Functors_Lambdas | Функторы, лямбды, алгоритмы STL | [📄](03_Functors_Lambdas/theory.md) |
+| 04_Chrono | Измерение времени (chrono) | [📄](04_Chrono/theory.md) |
 
 Задачи: [03_STL_Advanced/Practice_Exercises/problems.md](./03_STL_Advanced/Practice_Exercises/problems.md)
 
@@ -54,7 +54,7 @@
 
 ## Как использовать
 
-Каждая папка с темой содержит `main.cpp` с примером кода и комментариями-объяснениями.  
+Каждая папка с темой содержит `main.cpp` с примером кода и `theory.md` с теорией.  
 В каждом разделе есть папка `Practice/` с файлом `problems.md` (условия задач) и папками с решениями.
 
 ## Требования
